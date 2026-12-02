@@ -1,0 +1,19 @@
+{
+  "name": "jp-geocoder",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@geolonia/normalize-japanese-addresses": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "perry": {
+    "allowJsRuntime": true,
+    "allowedHosts": [
+      "japanese-addresses-v2.geoloniamaps.com"
+    ]
+  }
+}
+
